@@ -1,0 +1,27 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Outfit:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  
+  --color-brand-green: #2D4A3E; /* Earth Green */
+  --color-brand-grey: #5C5C5C;  /* Warm Grey */
+  --color-brand-light: #F8F9FA;
+  
+  --shadow-premium: 0 20px 50px rgba(8, 112, 184, 0.07);
+}
+
+@layer base {
+  body {
+    @apply bg-white text-slate-900 antialiased overflow-x-hidden;
+  }
+}
+
+.glass {
+  @apply backdrop-blur-md bg-white/70 border-b border-gray-100;
+}
+
+.text-gradient {
+  @apply bg-clip-text text-transparent bg-gradient-to-r from-brand-green to-brand-grey;
+}
